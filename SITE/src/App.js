@@ -44,9 +44,7 @@ function App() {
 
 	const [shotInfo, setShotInfo] = useState(false)
 
-	const adText = lenguageRU
-		? 'For your marketing. Email: swim.sport@mail.ru'
-		: 'Место для вашей рекламы. Email: swim.sport@mail.ru'
+	const adText = ' '
 
 	return (
 		<div className="App">
